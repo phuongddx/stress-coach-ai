@@ -70,7 +70,7 @@ const viSidebar = {
 }
 
 export default defineConfig({
-  base: '/stress-coach-ai/',
+  base: process.env.DOCS_BASE ?? '/stress-coach-ai/',
   cleanUrls: true,
   srcExclude: ['public/**', 'scripts/**', 'AGENTS.md', 'README.md'],
   title: 'Stress AI Coach Help',
