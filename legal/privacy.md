@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: November 23, 2026*
+*Last updated: December 7, 2026*
 
 This Privacy Policy describes and governs the manner in which Stress Monitor LTD, a company incorporated in England and Wales, with registered offices at 71-75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ ("we", "us", "our" or the "Company"), collects, uses, maintains and discloses information about you when you use the StressMonitor mobile application ("StressMonitor" or the "App") and our other online services (collectively, the "Services").
 
@@ -14,6 +14,7 @@ We may collect and process the following key categories of information:
 - **AI Coaching Chat content**: the messages you send in AI Coaching Chat, together with any photos or videos you choose to attach, and the derived stress context described below (see "AI Coaching Chat & Third-Party Artificial Intelligence Technology").
 - **Device and app identifiers**: identifiers transmitted to Google (Firebase Authentication / Google Sign-In) strictly for authentication and app functionality; never used for tracking or advertising.
 - **Product interaction data**: basic app-interaction data (for example, which features are used) shared via Google Firebase for app functionality; never used for tracking or advertising.
+- **Anonymous usage analytics**: the App sends anonymous usage signals to TelemetryDeck, a privacy-focused analytics service, to help us understand which parts of the App work and which do not. Signals describe app events only, for example that onboarding was completed, the paywall was shown, a purchase finished or a breathing session ended, with simple labels such as the subscription plan. They never contain Health Information (no heart rate variability, heart rate, sleep, step count, stress score or biological age, as values or ranges) and never contain your chat content. TelemetryDeck also receives default technical metadata with each signal, such as app version and build, operating system version, device model, locale, a session identifier and a salted, hashed install identifier; the full list is at https://docs.telemetrydeck.com/ingest/default-parameters/. This data is not linked to your identity and is not used for tracking or advertising.
 - **Support communications**: if you contact us, we receive whatever information you choose to include (for example, your email address and the content of your message).
 
 We do not collect your name, phone number, or payment details. Payments for the optional StressMonitor Plus subscription are processed entirely by Apple and are not visible to us; we receive only a confirmation of your subscription status from Apple, which we use to unlock Plus features.
@@ -70,7 +71,7 @@ We do not use Health Information or chat content for advertising, marketing, or 
 
 ## To Whom We Disclose Information
 
-- **Service providers who act on our behalf.** Google (Firebase Authentication and related app-functionality services) and the third-party cloud hosting and AI technology providers that power AI Coaching Chat. These providers process information solely to deliver their services to us.
+- **Service providers who act on our behalf.** Google (Firebase Authentication and related app-functionality services), TelemetryDeck (anonymous usage analytics), and the third-party cloud hosting and AI technology providers that power AI Coaching Chat. These providers process information solely to deliver their services to us.
 - **In accordance with applicable law.** We may disclose information to appropriate authorities if we believe disclosure is in accordance with, or required by, any applicable law, including lawful requests by public authorities.
 - **In connection with a business transfer.** In the event of a reorganization, merger, acquisition, or sale of company assets, we may transfer information we collect to the relevant third party.
 - **With your consent or at your direction.**
@@ -84,7 +85,7 @@ We do not sell or rent your personal information, and we do not share it with ad
 ## Data We Do Not Collect
 
 - Raw HealthKit readings are never transmitted to our servers. The only exception is the derived data described in "AI Coaching Chat" above.
-- No third-party analytics or advertising trackers. Google/Firebase is used for sign-in and app functionality only.
+- No advertising trackers. Google/Firebase is used for sign-in and app functionality only; TelemetryDeck receives only the anonymous usage signals described above, never Health Information.
 - No advertising identifiers are collected or transmitted.
 - HealthKit data is never used for advertising or marketing.
 

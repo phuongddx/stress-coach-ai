@@ -1,6 +1,6 @@
 # Chính sách bảo mật
 
-*Cập nhật lần cuối: 23 tháng 11 năm 2026*
+*Cập nhật lần cuối: 7 tháng 12 năm 2026*
 
 ## Tổng quan
 
@@ -15,11 +15,12 @@ StressMonitor cam kết bảo vệ quyền riêng tư của bạn. Tất cả d�
 - **Nội dung tin nhắn trò chuyện** — tin nhắn bạn gửi trong Trò Chuyện Cùng AI, lưu giữ theo chính sách lưu trữ lịch sử trò chuyện của máy chủ (xem "Trò Chuyện Cùng AI")
 - **Mã nhận dạng thiết bị & ứng dụng** — mã nhận dạng thiết bị và ứng dụng được truyền cho Google (Firebase Auth / Google Sign-In) chỉ nhằm xác thực và phục vụ chức năng ứng dụng; không bao giờ dùng để theo dõi hay quảng cáo
 - **Tương tác sản phẩm** — dữ liệu tương tác cơ bản với ứng dụng (ví dụ: tính năng nào được sử dụng) được chia sẻ qua Google Firebase cho chức năng ứng dụng; không bao giờ dùng để theo dõi hay quảng cáo
+- **Phân tích sử dụng ẩn danh** — ứng dụng gửi tín hiệu sử dụng ẩn danh tới TelemetryDeck, một dịch vụ phân tích chú trọng quyền riêng tư, chỉ mô tả sự kiện trong ứng dụng (ví dụ: hoàn tất onboarding, mở màn hình gói Plus, mua xong, kết thúc một phiên thở) kèm nhãn đơn giản như gói đăng ký. Tín hiệu không bao giờ chứa dữ liệu sức khỏe (HRV, nhịp tim, giấc ngủ, số bước, điểm stress, tuổi sinh học, dù là giá trị hay khoảng) hay nội dung trò chuyện. TelemetryDeck cũng nhận siêu dữ liệu kỹ thuật mặc định, ví dụ phiên bản ứng dụng, phiên bản hệ điều hành, đời máy, ngôn ngữ vùng, mã phiên và mã cài đặt đã băm kèm salt; danh sách đầy đủ: https://docs.telemetrydeck.com/ingest/default-parameters/. Dữ liệu này không gắn với danh tính của bạn và không dùng để theo dõi hay quảng cáo
 
 ## Dữ liệu chúng tôi không thu thập
 
 - Dữ liệu HealthKit thô không bao giờ được truyền lên máy chủ của chúng tôi — ngoại lệ duy nhất là dữ liệu đã xử lý được mô tả trong mục "Trò Chuyện Cùng AI" dưới đây
-- Không có phân tích bên thứ ba hoặc trình theo dõi quảng cáo (Google/Firebase chỉ dùng để đăng nhập — xem "Mã nhận dạng thiết bị & ứng dụng" trên)
+- Không có trình theo dõi quảng cáo (Google/Firebase chỉ dùng để đăng nhập — xem "Mã nhận dạng thiết bị & ứng dụng" trên; TelemetryDeck chỉ nhận tín hiệu sử dụng ẩn danh nêu trên, không bao giờ nhận dữ liệu sức khỏe)
 - Không có mã nhận dạng quảng cáo
 - Dữ liệu HealthKit không bao giờ dùng cho quảng cáo hoặc marketing
 
