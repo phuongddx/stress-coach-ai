@@ -1,6 +1,6 @@
 # Chính sách bảo mật
 
-*Cập nhật lần cuối: 7 tháng 12 năm 2026*
+*Cập nhật lần cuối: 8 tháng 12 năm 2026*
 
 ## Tổng quan
 
@@ -11,9 +11,9 @@ StressMonitor cam kết bảo vệ quyền riêng tư của bạn. Tất cả d�
 - **Heart Rate Variability (HRV)** — chỉ đọc từ Apple Health
 - **Nhịp tim lúc nghỉ** — chỉ đọc từ Apple Health
 - **Điểm căng thẳng tính toán** — xử lý trên thiết bị, lưu cục bộ qua SwiftData
-- **Ảnh & video** — chỉ những ảnh hoặc video bạn chọn chia sẻ trong Trò Chuyện Cùng AI; được gửi kèm tin nhắn của bạn để tạo phản hồi (xem "Trò Chuyện Cùng AI")
 - **Nội dung tin nhắn trò chuyện** — tin nhắn bạn gửi trong Trò Chuyện Cùng AI, lưu giữ theo chính sách lưu trữ lịch sử trò chuyện của máy chủ (xem "Trò Chuyện Cùng AI")
 - **Mã nhận dạng thiết bị & ứng dụng** — mã nhận dạng thiết bị và ứng dụng được truyền cho Google (Firebase Auth / Google Sign-In) chỉ nhằm xác thực và phục vụ chức năng ứng dụng; không bao giờ dùng để theo dõi hay quảng cáo
+- **Địa chỉ email** — khi bạn đăng nhập bằng Apple hoặc Google, chúng tôi lưu địa chỉ email của tài khoản đó (với Đăng nhập bằng Apple, đây có thể là địa chỉ chuyển tiếp ẩn của Apple) để tạo và quản lý tài khoản của bạn; không dùng để theo dõi hay quảng cáo
 - **Tương tác sản phẩm** — dữ liệu tương tác cơ bản với ứng dụng (ví dụ: tính năng nào được sử dụng) được chia sẻ qua Google Firebase cho chức năng ứng dụng; không bao giờ dùng để theo dõi hay quảng cáo
 - **Phân tích sử dụng ẩn danh** — ứng dụng gửi tín hiệu sử dụng ẩn danh tới TelemetryDeck, một dịch vụ phân tích chú trọng quyền riêng tư, chỉ mô tả sự kiện trong ứng dụng (ví dụ: hoàn tất onboarding, mở màn hình gói Plus, mua xong, kết thúc một phiên thở) kèm nhãn đơn giản như gói đăng ký. Tín hiệu không bao giờ chứa dữ liệu sức khỏe (HRV, nhịp tim, giấc ngủ, số bước, điểm stress, tuổi sinh học, dù là giá trị hay khoảng) hay nội dung trò chuyện. TelemetryDeck cũng nhận siêu dữ liệu kỹ thuật mặc định, ví dụ phiên bản ứng dụng, phiên bản hệ điều hành, đời máy, ngôn ngữ vùng, mã phiên và mã cài đặt đã băm kèm salt; danh sách đầy đủ: https://docs.telemetrydeck.com/ingest/default-parameters/. Dữ liệu này không gắn với danh tính của bạn và không dùng để theo dõi hay quảng cáo
 
@@ -32,7 +32,7 @@ Nếu bạn bật đồng bộ iCloud, lịch sử căng thẳng đồng bộ qu
 
 Khi bạn mở Trò Chuyện Cùng AI, ứng dụng gửi các giá trị đã xử lý đến máy chủ của StressMonitor để tạo phản hồi tư vấn: điểm căng thẳng, phân loại căng thẳng, độ tin cậy, xu hướng, và điểm số đã chuẩn hóa theo từng yếu tố cho HRV, nhịp tim, giấc ngủ, hoạt động và hồi phục. Dữ liệu HealthKit thô (ví dụ: giá trị HRV chính xác theo milisecond, nhịp tim chính xác theo bpm) không bao giờ được gửi kèm.
 
-Yêu cầu này được thực hiện qua một phiên đăng nhập xác thực (Bearer JWT, được thiết lập qua Firebase Auth — đăng nhập ẩn danh hoặc Google Sign-In). Tin nhắn trò chuyện và dữ liệu đã xử lý này được lưu giữ theo chính sách lưu trữ lịch sử trò chuyện của máy chủ, tách biệt với dữ liệu sức khỏe lưu trên thiết bị đã nêu trên. Nếu bạn đính kèm ảnh hoặc video trong trò chuyện, nội dung đó được gửi kèm tin nhắn và áp dụng chính sách lưu giữ tương tự.
+Yêu cầu này được thực hiện qua một phiên đăng nhập xác thực (Bearer JWT, được thiết lập qua Firebase Auth — đăng nhập ẩn danh, Đăng nhập bằng Apple hoặc Google Sign-In). Tin nhắn trò chuyện và dữ liệu đã xử lý này được lưu giữ theo chính sách lưu trữ lịch sử trò chuyện của máy chủ, tách biệt với dữ liệu sức khỏe lưu trên thiết bị đã nêu trên.
 
 ## Gói đăng ký StressMonitor Plus
 

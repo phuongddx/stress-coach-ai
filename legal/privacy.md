@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 7, 2026*
+*Last updated: December 8, 2026*
 
 This Privacy Policy describes and governs the manner in which Stress Monitor LTD, a company incorporated in England and Wales, with registered offices at 71-75 Shelton Street, Covent Garden, London, United Kingdom, WC2H 9JQ ("we", "us", "our" or the "Company"), collects, uses, maintains and discloses information about you when you use the StressMonitor mobile application ("StressMonitor" or the "App") and our other online services (collectively, the "Services").
 
@@ -11,8 +11,9 @@ Please read this Privacy Policy carefully before you start to use the Services. 
 We may collect and process the following key categories of information:
 
 - **Health Information**: see "Health Information from Apple Health" below.
-- **AI Coaching Chat content**: the messages you send in AI Coaching Chat, together with any photos or videos you choose to attach, and the derived stress context described below (see "AI Coaching Chat & Third-Party Artificial Intelligence Technology").
+- **AI Coaching Chat content**: the messages you send in AI Coaching Chat and the derived stress context described below (see "AI Coaching Chat & Third-Party Artificial Intelligence Technology").
 - **Device and app identifiers**: identifiers transmitted to Google (Firebase Authentication / Google Sign-In) strictly for authentication and app functionality; never used for tracking or advertising.
+- **Email address**: when you sign in with Apple or Google, we store the email address of that account (with Sign in with Apple, this can be a private relay address from Apple) to create and manage your account. We do not use it for tracking or advertising.
 - **Product interaction data**: basic app-interaction data (for example, which features are used) shared via Google Firebase for app functionality; never used for tracking or advertising.
 - **Anonymous usage analytics**: the App sends anonymous usage signals to TelemetryDeck, a privacy-focused analytics service, to help us understand which parts of the App work and which do not. Signals describe app events only, for example that onboarding was completed, the paywall was shown, a purchase finished or a breathing session ended, with simple labels such as the subscription plan. They never contain Health Information (no heart rate variability, heart rate, sleep, step count, stress score or biological age, as values or ranges) and never contain your chat content. TelemetryDeck also receives default technical metadata with each signal, such as app version and build, operating system version, device model, locale, a session identifier and a salted, hashed install identifier; the full list is at https://docs.telemetrydeck.com/ingest/default-parameters/. This data is not linked to your identity and is not used for tracking or advertising.
 - **Support communications**: if you contact us, we receive whatever information you choose to include (for example, your email address and the content of your message).
@@ -28,8 +29,8 @@ StressMonitor has **read-only** access to Apple Health. We never write data back
 ## How We Collect Information
 
 - **From your device, with permission.** Health Information is read from Apple Health only after you grant the requested read permissions, and only on your device.
-- **From you, when you use optional features.** When you open AI Coaching Chat, the app transmits the derived stress context and any messages or attachments you send, as described below.
-- **Authentication.** When you use features that require a session, a Firebase authentication session is established — via anonymous sign-in or Google Sign-In, at your choice.
+- **From you, when you use optional features.** When you open AI Coaching Chat, the app transmits the derived stress context and the messages you send, as described below.
+- **Authentication.** When you use features that require a session, a Firebase authentication session is established — via anonymous sign-in, Sign in with Apple or Google Sign-In, at your choice. If you sign in with Apple or Google, we store the email address of that account, as described above.
 
 By providing us with this information or allowing us access to Apple Health, you consent to your information being collected, used, disclosed, processed and stored in accordance with this Privacy Policy.
 
@@ -45,7 +46,7 @@ If you enable iCloud sync, your stress history syncs across your own Apple devic
 
 AI Coaching Chat is an optional feature that you initiate. When you open a chat, the app sends the following derived values to StressMonitor's backend to generate a coaching response: your stress score, stress category, confidence, trend, and a per-factor breakdown of normalized HRV, heart rate, sleep, activity, and recovery scores. **Raw HealthKit sample values (for example, exact HRV readings in milliseconds or exact heart rate in bpm) are never included.**
 
-This request carries an authenticated session (a Bearer JWT established via Firebase Authentication — anonymous sign-in or Google Sign-In). The messages you send, any photos or videos you attach, and this derived context are retained according to the backend's own chat-history retention policy, separate from the on-device health store.
+This request carries an authenticated session (a Bearer JWT established via Firebase Authentication — anonymous sign-in, Sign in with Apple or Google Sign-In). The messages you send and this derived context are retained according to the backend's own chat-history retention policy, separate from the on-device health store.
 
 To generate responses, we use third-party cloud hosting and artificial intelligence ("AI") technology providers. Processing by those providers is subject to their respective privacy policies and data handling practices.
 
@@ -108,7 +109,7 @@ We use commercially reasonable security technologies and procedures — includin
 ## How Long We Keep Your Information
 
 - **On-device data** (health-derived scores, history, preferences) is stored on your device until you delete it (Settings → Data & support → Manage data → Delete all snapshots) or uninstall the App.
-- **Chat records** (messages, attachments, and derived context sent to the backend) are retained according to the backend's chat-history retention policy.
+- **Chat records** (messages and derived context sent to the backend) are retained according to the backend's chat-history retention policy.
 - **Session and authentication records** are retained only as long as necessary to provide the Services and for a reasonable period thereafter to fulfill outstanding obligations, resolve disputes, or comply with Applicable Law.
 
 ## Our Services Are Not Intended For Children
